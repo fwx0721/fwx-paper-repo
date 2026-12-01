@@ -32,7 +32,7 @@ fwx-paper/
 WorkBuddy 用户级 skill 目录：
 
 ```bash
-git clone https://github.com/<your-name>/fwx-paper.git ~/.workbuddy/skills/fwx-paper
+git clone https://github.com/fwx0721/fwx-paper-repo.git ~/.workbuddy/skills/fwx-paper
 ```
 
 Windows 默认路径为 `C:\Users\<user>\.workbuddy\skills\fwx-paper`。也可直接解压 zip 到该目录。
